@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PerfectlyFit UF</title>
+    <link rel="icon" type="image/png" href="8.png">
+    <link rel="icon" type="image/png" href="8.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-brand">PerfectlyFit UF</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Hem</a>
+                <a href="about.html" class="nav-link">Om oss</a>
+                <a href="product.html" class="nav-link">Produkt</a>
+                <a href="contact.html" class="nav-link">Kontakt</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Animated Background Elements -->
+        <div class="hero-bg-elements">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge glass-effect">
+                    <span class="badge-text">Innovation inom komfort</span>
+                </div>
+                <h1 class="hero-title gradient-text">Din kropp, din passform, din BH</h1>
+                <p class="hero-subtitle">PerfectlyFit UF tar fram anpassade BH:ar som formas efter varje kropp. Vi firar
+                    det unika och låter passformen följa dig – inte tvärtom.</p>
+                <div class="hero-stats">
+                    <article class="hero-metric glass-effect">
+                        <span class="hero-metric-icon"><i class="fas fa-ruler-combined"></i></span>
+                        <p class="hero-metric-title">Anpassad passform</p>
+                    </article>
+                    <article class="hero-metric glass-effect">
+                        <span class="hero-metric-icon"><i class="fas fa-gem"></i></span>
+                        <p class="hero-metric-title">Premium material</p>
+                    </article>
+                    <article class="hero-metric glass-effect">
+                        <span class="hero-metric-icon"><i class="fas fa-feather"></i></span>
+                        <p class="hero-metric-title">Komfort först</p>
+                    </article>
+                </div>
+                <div class="hero-actions">
+                    <a href="about.html" class="cta-button primary neon-button">Läs om oss</a>
+                    <a href="product.html" class="cta-button secondary glass-button">Se produkterna</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-visual glass-effect">
+                    <span class="hero-visual-glow" aria-hidden="true"></span>
+                    <img src="5.png" alt="Måttbeställda BH:ar" class="hero-img" id="hero-main-img"
+                        data-img-light="5.png" data-img-dark="6.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About PerfectlyFit UF Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-header">
+                    <h2 class="section-title gradient-text">Om PerfectlyFit UF</h2>
+                </div>
+                <div class="about-text glass-effect">
+                    <p>Vår affärsidé är att hjälpa kvinnor känna sig bekväma i sina kroppar varje dag. Vi skapar
+                        innovativa, anpassade BH:ar som utgår från varje individs unika kropp.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card glass-effect">
+                        <div class="feature-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <h3>Precisionsmätning</h3>
+                        <p>Avancerad mätteknik säkerställer rätt passform för just din kropp</p>
+                    </div>
+                    <div class="feature-card glass-effect">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Komfort först</h3>
+                        <p>Designad med premiumtyger och ergonomi för en trygg känsla hela dagen</p>
+                    </div>
+                    <div class="feature-card glass-effect">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Premiumkvalitet</h3>
+                        <p>Utvalda material som håller formen och känslan längre</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Interactive Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card glass-effect">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Nöjdhet</div>
+                </div>
+                <div class="stat-card glass-effect">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Års erfarenhet</div>
+                </div>
+                <div class="stat-card glass-effect">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Kvalitetsgaranti</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Redo för din perfekta passform?</h2>
+                <p>Anslut dig till kvinnor som redan hittat trygghet och komfort i våra lösningar.</p>
+                <div class="cta-actions">
+                    <a href="product.html" class="cta-button primary large">Gå till produkterna</a>
+                    <a href="contact.html" class="cta-button secondary large">Kontakta oss</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>PerfectlyFit UF</h3>
+                    <p>BH:ar designade för att ge komfort, hållbarhet och självsäkerhet i varje rörelse.</p>
+                    <a href="product.html" class="footer-cta">
+                        <i class="fas fa-arrow-right"></i> Beställ
+                    </a>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-column">
+                        <h4>Kontakt</h4>
+                        <ul class="footer-list">
+                            <li class="footer-contact">
+                                <i class="fas fa-phone"></i>
+                                <span class="footer-contact-text">
+                                    <span class="footer-contact-name">Hana A. Mohamed</span>
+                                    <span class="footer-contact-number">076 577 67 89</span>
+                                </span>
+                            </li>
+                            <li class="footer-contact">
+                                <i class="fas fa-phone"></i>
+                                <span class="footer-contact-text">
+                                    <span class="footer-contact-name">Sara Syrafi</span>
+                                    <span class="footer-contact-number">073 640 76 85</span>
+                                </span>
+                            </li>
+                            <li class="footer-contact">
+                                <i class="fas fa-phone"></i>
+                                <span class="footer-contact-text">
+                                    <span class="footer-contact-name">Alan Gadan</span>
+                                    <span class="footer-contact-number">070 421 69 87</span>
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Snabblänkar</h4>
+                        <ul class="footer-list footer-nav">
+                            <li><a href="index.html">Hem</a></li>
+                            <li><a href="about.html">Om oss</a></li>
+                            <li><a href="product.html">Produkt</a></li>
+                            <li><a href="contact.html">Kontakt</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Följ oss</h4>
+                        <div class="footer-social">
+                            <a href="https://www.linkedin.com/in/hana-mohamed-06385636a/" target="_blank" rel="noopener"
+                                aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://www.instagram.com/perfectlyfit.uf" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@perfectlyfit.uf" target="_blank" rel="noopener"
+                                aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2025 PerfectlyFit UF. Alla rättigheter förbehållna.</span>
+                <span>Skapad med omtanke i Sverige.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

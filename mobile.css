@@ -1,0 +1,152 @@
+/* ===== MOBILE RESPONSIVENESS ===== */
+@media (max-width: 768px) {
+
+    /* Typography adjustments */
+    .page-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .hero-title {
+        font-size: var(--font-size-3xl) !important;
+    }
+
+    .hero-subtitle {
+        font-size: var(--font-size-base) !important;
+    }
+
+    /* Navigation mobile */
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: var(--bg-primary);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: var(--shadow-lg);
+        padding: var(--spacing-lg) 0;
+        gap: var(--spacing-md);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Container padding */
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+
+    /* Hero sections */
+    .hero {
+        padding: 100px 0 var(--spacing-2xl);
+    }
+
+    .hero-content {
+        padding: 0 var(--spacing-md);
+    }
+
+    /* Grid layouts */
+    .checkout-grid {
+        grid-template-columns: 1fr !important;
+        gap: var(--spacing-lg) !important;
+    }
+
+    .features-grid,
+    .team-grid,
+    .product-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Buttons */
+    .cta-button {
+        width: 100%;
+        padding: var(--spacing-md) var(--spacing-lg);
+    }
+
+    /* Forms */
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        font-size: 16px;
+        /* Prevents zoom on iOS */
+    }
+
+    /* Product page */
+    .product-details {
+        flex-direction: column;
+    }
+
+    .product-image-section,
+    .product-info-section {
+        width: 100% !important;
+    }
+
+    /* Basket sidebar */
+    .basket-sidebar {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Cards */
+    .feature-card,
+    .team-card,
+    .product-card {
+        margin-bottom: var(--spacing-lg);
+    }
+
+    /* Spacing adjustments */
+    section {
+        padding: var(--spacing-2xl) 0;
+    }
+
+    /* Touch targets */
+    .nav-link,
+    .theme-toggle,
+    button {
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* Extra small screens */
+    .page-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .section-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .cta-button {
+        font-size: var(--font-size-sm);
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+}

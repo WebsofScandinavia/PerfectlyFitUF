@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tack för din beställning! - PerfectlyFit UF</title>
+    <link rel="icon" type="image/png" href="8.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .success-container {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 80px;
+        }
+
+        .success-icon {
+            font-size: 5rem;
+            color: #4CAF50;
+            margin-bottom: 2rem;
+            animation: scaleIn 0.5s ease-out;
+        }
+
+        .success-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .success-message {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+            color: var(--text-muted);
+        }
+
+        @keyframes scaleIn {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-brand">PerfectlyFit UF</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Hem</a>
+                <a href="about.html" class="nav-link">Om oss</a>
+                <a href="product.html" class="nav-link">Produkt</a>
+                <a href="contact.html" class="nav-link">Kontakt</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="success-container">
+        <div class="success-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h1 class="success-title">Tack för din beställning!</h1>
+        <p class="success-message">
+            Din betalning har genomförts. Vi har skickat en bekräftelse till din e-postadress.
+            Vi kommer att kontakta dig inom kort för att boka in en tid för måttagning.
+        </p>
+        <a href="index.html" class="cta-button primary">Tillbaka till startsidan</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; 2025 PerfectlyFit UF. Alla rättigheter förbehållna.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const basket = JSON.parse(localStorage.getItem('basket')) || [];
+            const customerDetails = JSON.parse(localStorage.getItem('customerDetails'));
+
+            // Only send email if we have order data
+            if (basket.length > 0 && customerDetails) {
+                const total = basket.reduce((sum, item) => sum + (item.price * (item.quantity || 1)), 0);
+
+                // Format order summary
+                const orderSummary = basket.map(item => {
+                    const quantity = item.quantity || 1;
+                    const colorMap = { 'burgundy': 'Vinröd', 'black': 'Svart', 'white': 'Vit', 'beige': 'Beige' };
+                    const color = colorMap[item.color] || item.color;
+
+                    // Hide color/size details for inserts
+                    let detailsText = '';
+                    if (item.productId !== 'inserts') {
+                        detailsText = `\n  Färg: ${color}, Storlek: ${item.cupSize}`;
+                    }
+
+                    return `- ${quantity}x ${item.productName} (${item.productSubtitle || ''})${detailsText}\n  Pris: ${item.price * quantity} kr`;
+                }).join('\n\n');
+
+                const message = `
+NY BESTÄLLNING MOTTAGEN!
+
+KUNDUPPGIFTER:
+Namn: ${customerDetails.name}
+E-post: ${customerDetails.email}
+Telefon: ${customerDetails.phone}
+Adress: ${customerDetails.address}
+Meddelande: ${customerDetails.message || 'Inget meddelande'}
+
+BESTÄLLNING:
+${orderSummary}
+
+TOTALT: ${total} kr
+
+----------------------------------------
+Denna beställning har betalats via Stripe.
+`;
+
+                // Prepare form data for Web3Forms
+                const formData = new FormData();
+                formData.append('access_key', 'e56bccc1-c0d8-4de8-8bbb-5a0310d2c32f');
+                formData.append('subject', `Ny beställning från ${customerDetails.name}`);
+                formData.append('name', customerDetails.name);
+                formData.append('email', customerDetails.email);
+                formData.append('message', message);
+
+                // Send email
+                fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    body: formData
+                })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.success) {
+                            console.log('Order confirmation sent successfully');
+                            // Clear cart after successful email
+                            localStorage.removeItem('basket');
+                            localStorage.removeItem('customerDetails');
+                            // Update cart count in UI
+                            updateBasketDisplay();
+                        } else {
+                            console.error('Failed to send order confirmation', data);
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error sending order confirmation:', error);
+                    });
+            } else {
+                // If no data, just clear to be safe (or it was a refresh)
+                localStorage.removeItem('basket');
+                localStorage.removeItem('customerDetails');
+            }
+        });
+    </script>
+</body>
+
+</html>

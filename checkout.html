@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kassa - PerfectlyFit UF</title>
+    <link rel="icon" type="image/png" href="8.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-brand">PerfectlyFit UF</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Hem</a>
+                <a href="about.html" class="nav-link">Om oss</a>
+                <a href="product.html" class="nav-link">Produkt</a>
+                <a href="contact.html" class="nav-link">Kontakt</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section" style="padding-top: 120px; padding-bottom: 60px;">
+        <div class="container">
+            <h1 class="page-title">Kassa</h1>
+
+            <div class="checkout-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                <!-- Order Summary -->
+                <div class="order-summary glass-effect" style="padding: 30px; border-radius: 16px;">
+                    <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 20px; text-align: left;">Din
+                        beställning</h2>
+                    <div id="checkout-items">
+                        <!-- Items will be populated by JS -->
+                        <p>Laddar din kundvagn...</p>
+                    </div>
+                    <div class="checkout-total"
+                        style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--glass-border); font-size: 1.2rem; font-weight: bold; display: flex; justify-content: space-between;">
+                        <span>Totalt:</span>
+                        <span id="checkout-total-price">0 kr</span>
+                    </div>
+                </div>
+
+                <!-- Customer Details Form -->
+                <div class="customer-details glass-effect" style="padding: 30px; border-radius: 16px;">
+                    <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 20px; text-align: left;">Dina
+                        uppgifter</h2>
+                    <form id="checkout-form">
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label for="customer-name"
+                                style="display: block; margin-bottom: 8px; font-weight: 500;">Namn *</label>
+                            <input type="text" id="customer-name" name="name" placeholder="För- och efternamn" required
+                                style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.9);">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label for="customer-email"
+                                style="display: block; margin-bottom: 8px; font-weight: 500;">E-post *</label>
+                            <input type="email" id="customer-email" name="email" placeholder="namn@exempel.se" required
+                                style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.9);">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label for="customer-phone"
+                                style="display: block; margin-bottom: 8px; font-weight: 500;">Telefon *</label>
+                            <input type="tel" id="customer-phone" name="phone" placeholder="+46 ..." required
+                                style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.9);">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label for="customer-address"
+                                style="display: block; margin-bottom: 8px; font-weight: 500;">Adress *</label>
+                            <input type="text" id="customer-address" name="address"
+                                placeholder="Gatuadress, Postnummer, Ort" required
+                                style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.9);">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label for="customer-message"
+                                style="display: block; margin-bottom: 8px; font-weight: 500;">Meddelande
+                                (Valfritt)</label>
+                            <textarea id="customer-message" name="message" placeholder="Övrig information..."
+                                style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.9); min-height: 100px; font-family: inherit;"></textarea>
+                        </div>
+
+                        <button type="button" id="pay-button" class="cta-button primary"
+                            style="width: 100%; margin-top: 20px;">
+                            <i class="fab fa-stripe"></i> Betala med Stripe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; 2025 PerfectlyFit UF. Alla rättigheter förbehållna.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://js.stripe.com/v3/"></script>
+    <script>
+        // Stripe Publishable Key
+        const stripe = Stripe('pk_live_51SZUzmRwnonKtzlNbDTU3nr2VtLb5kOkvbppwfeuJNVS2KOB4FsQVpK5jn3ajRupPHOZEZhEKWCU3sDQxcg56CyF00bKXz7NVo');
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const basket = JSON.parse(localStorage.getItem('basket')) || [];
+            const checkoutItems = document.getElementById('checkout-items');
+            const checkoutTotal = document.getElementById('checkout-total-price');
+            const payButton = document.getElementById('pay-button');
+
+            if (basket.length === 0) {
+                checkoutItems.innerHTML = '<p>Din kundvagn är tom.</p>';
+                checkoutTotal.textContent = '0 kr';
+                return;
+            }
+
+            let total = 0;
+            checkoutItems.innerHTML = basket.map(item => {
+                const quantity = item.quantity || 1;
+                total += item.price * quantity;
+                const colorMap = { 'burgundy': 'Vinröd', 'black': 'Svart', 'white': 'Vit', 'beige': 'Beige' };
+                const color = colorMap[item.color] || item.color;
+                const quantityLabel = quantity > 1 ? `${quantity} st ` : '';
+
+                // Hide color/size details for inserts
+                let detailsText = '';
+                if (item.productId !== 'inserts') {
+                    detailsText = `${item.productSubtitle || ''} • ${color} • ${item.cupSize}`;
+                } else {
+                    detailsText = item.productSubtitle || '';
+                }
+
+                return `
+                    <div class="checkout-item" style="display: flex; justify-content: space-between; margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid rgba(0,0,0,0.05);">
+                        <div>
+                            <h4 style="margin: 0;">${quantityLabel}${item.productName}</h4>
+                            <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">${detailsText}</p>
+                        </div>
+                        <span style="font-weight: 600;">${item.price * quantity} kr</span>
+                    </div>
+                `;
+            }).join('');
+
+            checkoutTotal.textContent = `${total} kr`;
+
+            payButton.addEventListener('click', function () {
+                const form = document.getElementById('checkout-form');
+                if (form.checkValidity()) {
+                    // Show loading state
+                    payButton.disabled = true;
+                    payButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Bearbetar...';
+
+                    const formData = new FormData(form);
+                    const customerEmail = formData.get('email');
+
+                    // Save customer details for success page
+                    const customerDetails = {
+                        name: formData.get('name'),
+                        email: formData.get('email'),
+                        phone: formData.get('phone'),
+                        address: formData.get('address'),
+                        message: formData.get('message')
+                    };
+                    localStorage.setItem('customerDetails', JSON.stringify(customerDetails));
+
+                    // Prepare data for backend
+                    const orderData = {
+                        items: basket,
+                        customerEmail: customerEmail
+                    };
+
+                    // Call backend to create checkout session
+                    fetch('create-checkout-session.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(orderData),
+                    })
+                        .then(response => response.json())
+                        .then(session => {
+                            if (session.error) {
+                                alert('Ett fel uppstod: ' + session.error);
+                                payButton.disabled = false;
+                                payButton.innerHTML = '<i class="fab fa-stripe"></i> Betala med Stripe';
+                            } else {
+                                // Redirect to Stripe Checkout
+                                return stripe.redirectToCheckout({ sessionId: session.id });
+                            }
+                        })
+                        .then(result => {
+                            if (result && result.error) {
+                                alert(result.error.message);
+                                payButton.disabled = false;
+                                payButton.innerHTML = '<i class="fab fa-stripe"></i> Betala med Stripe';
+                            }
+                        })
+                        .catch(error => {
+                            console.error('Error:', error);
+                            alert('Ett fel uppstod vid anslutning till betaltjänsten.');
+                            payButton.disabled = false;
+                            payButton.innerHTML = '<i class="fab fa-stripe"></i> Betala med Stripe';
+                        });
+
+                } else {
+                    form.reportValidity();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

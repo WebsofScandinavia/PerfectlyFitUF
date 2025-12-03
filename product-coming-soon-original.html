@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produkt kommer snart - PerfectlyFit UF</title>
+    <link rel="icon" type="image/png" href="8.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-brand">PerfectlyFit UF</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Hem</a>
+                <a href="about.html" class="nav-link">Om oss</a>
+                <a href="product.html" class="nav-link active">Produkt</a>
+                <a href="contact.html" class="nav-link">Kontakt</a>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Order Hero -->
+    <section class="product-order-hero">
+        <div class="container order-hero-grid">
+            <div class="order-hero-copy">
+                <span class="hero-pill">Måttbeställd</span>
+                <h1>Beställ din PerfectlyFit BH</h1>
+                <p>Få en BH som formas efter din kropp, dina behov och din vardag. Vi kombinerar hantverk, teknologi och
+                    personlig rådgivning för att leverera maximal komfort.</p>
+                <ul class="hero-highlights">
+                    <li><i class="fas fa-check"></i> Individuella mätningar och rådgivning</li>
+                    <li><i class="fas fa-check"></i> Premiumtyger och ergonomisk design</li>
+                    <li><i class="fas fa-check"></i> Produktion startar direkt efter beställning</li>
+                </ul>
+                <div class="hero-actions">
+                    <a href="#bestallning" class="cta-button primary large">Gör en beställning</a>
+                    <a href="#paket" class="cta-button secondary large">Utforska paketen</a>
+                </div>
+            </div>
+            <div class="order-hero-media glass-effect">
+                <img src="5.png" alt="PerfectlyFit BH" class="hero-product-img" id="product-hero-img"
+                    data-img-light="5.png" data-img-dark="6.png">
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="product-pricing" id="paket">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">Välj paket</h2>
+            </div>
+            <div class="pricing-grid">
+                <article class="pricing-card product-item" data-product-id="package-1" data-product-price="899"
+                    data-product-type="package">
+                    <span class="pricing-badge">Mest vald</span>
+                    <h3>Essential</h3>
+                    <p class="package-subtitle">1 BH + 3 inlägg</p>
+                    <div class="price-tag">899 kr</div>
+                    <ul class="package-list">
+                        <li><i class="fas fa-check"></i> Lyxig och komfortabel BH</li>
+                        <li><i class="fas fa-check"></i> Kvalitet</li>
+                        <li><i class="fas fa-check"></i> 3 inlägg på köpet</li>
+                    </ul>
+                    <button type="button" class="cta-button secondary add-to-basket-btn" data-product="package-1">Lägg i
+                        kundvagn</button>
+                </article>
+                <article class="pricing-card product-item" data-product-id="package-2" data-product-price="699"
+                    data-product-type="package">
+                    <h3>Classic</h3>
+                    <p class="package-subtitle">1 BH</p>
+                    <div class="price-tag">699 kr</div>
+                    <ul class="package-list">
+                        <li><i class="fas fa-check"></i> Vardag</li>
+                        <li><i class="fas fa-check"></i> Prisvänlig</li>
+                        <li><i class="fas fa-check"></i> Premiumkvalitet</li>
+                    </ul>
+                    <button type="button" class="cta-button secondary add-to-basket-btn" data-product="package-2">Lägg i
+                        kundvagn</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Individual Products Section -->
+    <section class="product-pricing" id="produkter">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">Enskilda produkter</h2>
+            </div>
+            <div class="pricing-grid">
+                <article class="pricing-card product-item" data-product-id="exclusive" data-product-price="419"
+                    data-product-type="product">
+                    <div class="product-image">
+                        <img src="5.png" alt="Exclusive BH">
+                    </div>
+                    <span class="pricing-badge">Premium</span>
+                    <h3>Exclusive</h3>
+                    <p class="package-subtitle">En BH</p>
+                    <div class="price-tag">419 kr</div>
+                    <ul class="package-list">
+                        <li><i class="fas fa-check"></i> Lyxig och komfortabel</li>
+                        <li><i class="fas fa-check"></i> Premiumkvalitet</li>
+                        <li><i class="fas fa-check"></i> Måttbeställd</li>
+                    </ul>
+                    <button type="button" class="cta-button secondary add-to-basket-btn" data-product="exclusive">Lägg i
+                        kundvagn</button>
+                </article>
+                <article class="pricing-card product-item" data-product-id="basic" data-product-price="319"
+                    data-product-type="product">
+                    <div class="product-image">
+                        <img src="5.png" alt="Basic BH">
+                    </div>
+                    <h3>Basic</h3>
+                    <p class="package-subtitle">En BH</p>
+                    <div class="price-tag">319 kr</div>
+                    <ul class="package-list">
+                        <li><i class="fas fa-check"></i> Vardag</li>
+                        <li><i class="fas fa-check"></i> Prisvänlig</li>
+                        <li><i class="fas fa-check"></i> Måttbeställd</li>
+                    </ul>
+                    <button type="button" class="cta-button secondary add-to-basket-btn" data-product="basic">Lägg i
+                        kundvagn</button>
+                </article>
+                <article class="pricing-card product-item" data-product-id="inserts" data-product-price="49"
+                    data-product-type="product">
+                    <div class="product-image">
+                        <img src="55.png" alt="3 inlägg">
+                    </div>
+                    <span class="pricing-badge muted">Extra</span>
+                    <h3>3 inlägg</h3>
+                    <p class="package-subtitle">Extra inlägg</p>
+                    <div class="price-tag">49 kr</div>
+                    <ul class="package-list">
+                        <li><i class="fas fa-check"></i> Uppdatera känslan</li>
+                        <li><i class="fas fa-check"></i> Fräscha variationer</li>
+                        <li><i class="fas fa-check"></i> Snabb leverans</li>
+                    </ul>
+                    <button type="button" class="cta-button secondary add-to-basket-btn" data-product="inserts">Lägg i
+                        kundvagn</button>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!DOCTYPE html>
+    <html lang="sv">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Produkt kommer snart - PerfectlyFit UF</title>
+        <link rel="icon" type="image/png" href="8.png">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+
+    <body>
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" class="nav-brand">PerfectlyFit UF</a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Hem</a>
+                    <a href="about.html" class="nav-link">Om oss</a>
+                    <a href="product.html" class="nav-link active">Produkt</a>
+                    <a href="contact.html" class="nav-link">Kontakt</a>
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Product Order Hero -->
+        <section class="product-order-hero">
+            <div class="container order-hero-grid">
+                <div class="order-hero-copy">
+                    <span class="hero-pill">Måttbeställd</span>
+                    <h1>Beställ din PerfectlyFit BH</h1>
+                    <p>Få en BH som formas efter din kropp, dina behov och din vardag. Vi kombinerar hantverk, teknologi
+                        och
+                        personlig rådgivning för att leverera maximal komfort.</p>
+                    <ul class="hero-highlights">
+                        <li><i class="fas fa-check"></i> Individuella mätningar och rådgivning</li>
+                        <li><i class="fas fa-check"></i> Premiumtyger och ergonomisk design</li>
+                        <li><i class="fas fa-check"></i> Produktion startar direkt efter beställning</li>
+                    </ul>
+                    <div class="hero-actions">
+                        <a href="#bestallning" class="cta-button primary large">Gör en beställning</a>
+                        <a href="#paket" class="cta-button secondary large">Utforska paketen</a>
+                    </div>
+                </div>
+                <div class="order-hero-media glass-effect">
+                    <img src="5.png" alt="PerfectlyFit BH" class="hero-product-img" id="product-hero-img"
+                        data-img-light="5.png" data-img-dark="6.png">
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages Section -->
+        <section class="product-pricing" id="paket">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">Välj paket</h2>
+                </div>
+                <div class="pricing-grid">
+                    <article class="pricing-card product-item" data-product-id="package-1" data-product-price="899"
+                        data-product-type="package">
+                        <span class="pricing-badge">Mest vald</span>
+                        <h3>Essential</h3>
+                        <p class="package-subtitle">1 BH + 3 inlägg</p>
+                        <div class="price-tag">899 kr</div>
+                        <ul class="package-list">
+                            <li><i class="fas fa-check"></i> Lyxig och komfortabel BH</li>
+                            <li><i class="fas fa-check"></i> Kvalitet</li>
+                            <li><i class="fas fa-check"></i> 3 inlägg på köpet</li>
+                        </ul>
+                        <button type="button" class="cta-button secondary add-to-basket-btn"
+                            data-product="package-1">Lägg i
+                            kundvagn</button>
+                    </article>
+                    <article class="pricing-card product-item" data-product-id="package-2" data-product-price="699"
+                        data-product-type="package">
+                        <h3>Classic</h3>
+                        <p class="package-subtitle">1 BH</p>
+                        <div class="price-tag">699 kr</div>
+                        <ul class="package-list">
+                            <li><i class="fas fa-check"></i> Vardag</li>
+                            <li><i class="fas fa-check"></i> Prisvänlig</li>
+                            <li><i class="fas fa-check"></i> Premiumkvalitet</li>
+                        </ul>
+                        <button type="button" class="cta-button secondary add-to-basket-btn"
+                            data-product="package-2">Lägg i
+                            kundvagn</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Individual Products Section -->
+        <section class="product-pricing" id="produkter">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title gradient-text">Enskilda produkter</h2>
+                </div>
+                <div class="pricing-grid">
+                    <article class="pricing-card product-item" data-product-id="exclusive" data-product-price="419"
+                        data-product-type="product">
+                        <div class="product-image">
+                            <img src="5.png" alt="Exclusive BH">
+                        </div>
+                        <span class="pricing-badge">Premium</span>
+                        <h3>Exclusive</h3>
+                        <p class="package-subtitle">En BH</p>
+                        <div class="price-tag">419 kr</div>
+                        <ul class="package-list">
+                            <li><i class="fas fa-check"></i> Lyxig och komfortabel</li>
+                            <li><i class="fas fa-check"></i> Premiumkvalitet</li>
+                            <li><i class="fas fa-check"></i> Måttbeställd</li>
+                        </ul>
+                        <button type="button" class="cta-button secondary add-to-basket-btn"
+                            data-product="exclusive">Lägg i
+                            kundvagn</button>
+                    </article>
+                    <article class="pricing-card product-item" data-product-id="basic" data-product-price="319"
+                        data-product-type="product">
+                        <div class="product-image">
+                            <img src="5.png" alt="Basic BH">
+                        </div>
+                        <h3>Basic</h3>
+                        <p class="package-subtitle">En BH</p>
+                        <div class="price-tag">319 kr</div>
+                        <ul class="package-list">
+                            <li><i class="fas fa-check"></i> Vardag</li>
+                            <li><i class="fas fa-check"></i> Prisvänlig</li>
+                            <li><i class="fas fa-check"></i> Måttbeställd</li>
+                        </ul>
+                        <button type="button" class="cta-button secondary add-to-basket-btn" data-product="basic">Lägg i
+                            kundvagn</button>
+                    </article>
+                    <article class="pricing-card product-item" data-product-id="inserts" data-product-price="49"
+                        data-product-type="product">
+                        <div class="product-image">
+                            <img src="55.png" alt="3 inlägg">
+                        </div>
+                        <span class="pricing-badge muted">Extra</span>
+                        <h3>3 inlägg</h3>
+                        <p class="package-subtitle">Extra inlägg</p>
+                        <div class="price-tag">49 kr</div>
+                        <ul class="package-list">
+                            <li><i class="fas fa-check"></i> Uppdatera känslan</li>
+                            <li><i class="fas fa-check"></i> Fräscha variationer</li>
+                            <li><i class="fas fa-check"></i> Snabb leverans</li>
+                        </ul>
+                        <button type="button" class="cta-button secondary add-to-basket-btn" data-product="inserts">Lägg
+                            i
+                            kundvagn</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Basket & Checkout Section -->
+        <section class="product-customizer" id="bestallning">
+            <div class="container">
+                <div class="basket-container">
+                    <div class="basket-section glass-effect">
+                        <div class="basket-header">
+                            <h3><i class="fas fa-shopping-basket"></i> Din kundvagn</h3>
+                            <span class="basket-count" id="basket-count">0</span>
+                        </div>
+                        <div id="basket-items" class="basket-items">
+                            <p class="basket-empty">Din kundvagn är tom.</p>
+                        </div>
+                        <div class="basket-total" id="basket-total">
+                            <span>Totalt: <strong>0 kr</strong></span>
+                        </div>
+                        <div class="basket-actions" id="basket-actions" style="display: none;">
+                            <button type="button" class="cta-button primary" id="stripe-checkout">
+                                <i class="fas fa-shopping-cart"></i> Betala
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <h3>PerfectlyFit UF</h3>
+                        <p>Måttbeställda BH:ar designade för att ge komfort, hållbarhet och självsäkerhet i varje
+                            rörelse.</p>
+                        <a href="product.html" class="footer-cta">
+                            <i class="fas fa-arrow-right"></i> Beställ
+                        </a>
+                    </div>
+                    <div class="footer-links-grid">
+                        <div class="footer-column">
+                            <h4>Kontakt</h4>
+                            <ul class="footer-list">
+                                <li class="footer-contact">
+                                    <i class="fas fa-phone"></i>
+                                    <span class="footer-contact-text">
+                                        <span class="footer-contact-name">Hana A. Mohamed</span>
+                                        <span class="footer-contact-number">076 577 67 89</span>
+                                    </span>
+                                </li>
+                                <li class="footer-contact">
+                                    <i class="fas fa-phone"></i>
+                                    <span class="footer-contact-text">
+                                        <span class="footer-contact-name">Sara Syrafi</span>
+                                        <span class="footer-contact-number">073 640 76 85</span>
+                                    </span>
+                                </li>
+                                <li class="footer-contact">
+                                    <i class="fas fa-phone"></i>
+                                    <span class="footer-contact-text">
+                                        <span class="footer-contact-name">Alan Gadan</span>
+                                        <span class="footer-contact-number">070 421 69 87</span>
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Snabblänkar</h4>
+                            <ul class="footer-list footer-nav">
+                                <li><a href="index.html">Hem</a></li>
+                                <li><a href="about.html">Om oss</a></li>
+                                <li><a href="product.html">Produkt</a></li>
+                                <li><a href="contact.html">Kontakt</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Följ oss</h4>
+                            <div class="footer-social">
+                                <a href="https://www.linkedin.com/in/hana-mohamed-06385636a/" target="_blank"
+                                    rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://www.instagram.com/perfectlyfit.uf" target="_blank" rel="noopener"
+                                    aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.tiktok.com/@perfectlyfit.uf" target="_blank" rel="noopener"
+                                    aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>&copy; 2025 PerfectlyFit UF. Alla rättigheter förbehållna.</span>
+                    <span>Skapad med omtanke i Sverige.</span>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+
+    </html>
